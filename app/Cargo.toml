@@ -1,0 +1,9 @@
+[package]
+name = "my-another"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+# No dependencies approved or installed yet.

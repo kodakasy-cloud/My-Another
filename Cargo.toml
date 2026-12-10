@@ -1,0 +1,8 @@
+[package]
+name = "ma-fnd-005-b-probe"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+rusqlite = { version = "=0.37.0", default-features = false, features = ["bundled-sqlcipher-vendored-openssl"] }
+argon2 = "=0.5.3"
+zeroize = "=1.8.1"

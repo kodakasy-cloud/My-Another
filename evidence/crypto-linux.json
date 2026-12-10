@@ -1,0 +1,57 @@
+{
+  "environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cryptography": "50.0.0",
+  "backend": "cryptography Argon2id/HKDF; libsodium XChaCha; Python HMAC",
+  "bench_ms": {
+    "1": {
+      "samples": [
+        59.24,
+        55.21,
+        60.95,
+        53.08,
+        55.93
+      ],
+      "median": 55.93,
+      "min": 53.08,
+      "max": 60.95
+    },
+    "2": {
+      "samples": [
+        129.22,
+        142.08,
+        135.28,
+        125.32,
+        136.2
+      ],
+      "median": 135.28,
+      "min": 125.32,
+      "max": 142.08
+    },
+    "3": {
+      "samples": [
+        398.64,
+        372.24,
+        366.3,
+        377.47,
+        386.27
+      ],
+      "median": 377.47,
+      "min": 366.3,
+      "max": 398.64
+    }
+  },
+  "checks": [
+    "HKDF RFC5869 TC1",
+    "HMAC RFC4231 TC1",
+    "P and R unwrap",
+    "wrong password",
+    "unknown profile",
+    "header MAC tamper",
+    "rewrap preserves R slot and RK",
+    "old P fails current",
+    "historical backup exact bytes (MOCK DB)",
+    "new P fails historical",
+    "backup tamper",
+    "backup trailing byte"
+  ]
+}

@@ -1,0 +1,13 @@
+id,teste,estado,evidencia,observacao
+W01,Iced 0.14 check build run offline,NOT_RUN,,Rust e Windows ausentes
+W02,Temas claro escuro Auto e destaque,NOT_RUN,,modelo apenas
+W03,DPI 100 125 150 200 e monitor misto,NOT_RUN,,mockups nao DPI
+W04,Contraste estados e foco teclado,NOT_RUN,,calculo de cores parcial
+W05,UIA Narrador e alto contraste,NOT_RUN,,sem Windows
+W06,Posse unica ticket replay descarte,NOT_RUN,,controle negativo String
+W07,IME clipboard e acessibilidade deliberada R,NOT_RUN,,sem Windows
+W08,Cerimonia limites e eventos reais,NOT_RUN,,modelo parcial
+W09,Primeiro frame neutro p95,NOT_RUN,,sem renderer
+W10,Worker responsivo e fence,NOT_RUN,,temporizador nao worker real
+W11,Revogacao tardia e reconciliacao,NOT_RUN,,modelo parcial
+W12,Licencas lockfile e reproducibilidade,NOT_RUN,,sem dependencias

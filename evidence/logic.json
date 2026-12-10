@@ -1,0 +1,70 @@
+{
+  "node": "v24.22.3",
+  "tests": [
+    {
+      "name": "auto claro",
+      "pass": true
+    },
+    {
+      "name": "auto escuro",
+      "pass": true
+    },
+    {
+      "name": "manual claro",
+      "pass": true
+    },
+    {
+      "name": "destaque invalido preservado",
+      "pass": true
+    },
+    {
+      "name": "destaque valido",
+      "pass": true
+    },
+    {
+      "name": "3 erros encerram",
+      "pass": true
+    },
+    {
+      "name": "guarda obrigatoria",
+      "pass": true
+    },
+    {
+      "name": "expiracao inatividade",
+      "pass": true
+    },
+    {
+      "name": "expiracao absoluta",
+      "pass": true
+    },
+    {
+      "name": "blur externo sintetico",
+      "pass": true
+    },
+    {
+      "name": "revogacao oculta e bloqueando ate ack",
+      "pass": true
+    },
+    {
+      "name": "cancelamento e terminal distintos",
+      "pass": true
+    },
+    {
+      "name": "atalho Ctrl+L",
+      "pass": true
+    }
+  ],
+  "contrast": {
+    "claro_texto": 13.981703505432394,
+    "escuro_texto": 14.95760315311402,
+    "claro_foco": 6.688573678644114,
+    "escuro_foco": 6.949471492621952
+  },
+  "latency_mock_dom_ms": {
+    "n": 10000,
+    "median": 0.0013519999999971333,
+    "p95": 0.00238399999999217,
+    "max": 1.0736399999999975
+  },
+  "warning": "Tempo de handler em DOM falso; não frame, não GPU, não Iced."
+}
